@@ -23,7 +23,7 @@ body {
     justify-content: center;
     flex-direction: column;
     padding: 5em;
-    width: 380px;
+    width: 450px;
     height: 35%;
     margin: 0 auto;
     border-radius: 1em;
@@ -33,7 +33,7 @@ body {
 #myLabel {
     font-style: oblique;
     font-weight: 700;
-    font-size: 1.5em;
+    font-size: 2em;
 }
 
 #myText {
@@ -42,6 +42,7 @@ body {
     text-align: center;
     margin: 0 auto;
     border-radius: 1em;
+    font-size: 1em;
 }
 
 #mySubmit {
@@ -53,6 +54,7 @@ body {
     transition: background 0.25s ease-in;
     background-color: #f4c430;
     color: #8b0000;
+    font-size: 1em;
 }
 
 #mySubmit:hover {
@@ -128,4 +130,5 @@ h2 {
 
 .popup button:hover {
   background: darkgray;
+
 }
