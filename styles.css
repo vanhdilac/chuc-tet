@@ -126,9 +126,11 @@ h2 {
   border-radius: 12px;
   cursor: pointer;
   transition: background 0.2s ease;
+    font-size: 1em;
 }
 
 .popup button:hover {
   background: darkgray;
 
 }
+
